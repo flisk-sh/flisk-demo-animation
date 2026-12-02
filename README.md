@@ -25,3 +25,5 @@ open flisk-demo-animation/index.html
 ---
 
 ⭐ **Like what you see?** [Star flisk](https://github.com/flisk-sh/flisk) so other developers can find it.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and verification.
