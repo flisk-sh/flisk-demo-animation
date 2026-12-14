@@ -1,6 +1,6 @@
 # Flisk Demo Animation
 
-Standalone, recording-friendly demo animation for [Flisk CLI](https://github.com/flisk-sh/flisk).
+Standalone, recording-friendly demo animation for [Flisk CLI](https://github.com/flisk-sh/flisk-cli).
 
 ## Files
 
@@ -24,6 +24,6 @@ open flisk-demo-animation/index.html
 
 ---
 
-⭐ **Like what you see?** [Star flisk](https://github.com/flisk-sh/flisk) so other developers can find it.
+⭐ **Like what you see?** [Star flisk](https://github.com/flisk-sh/flisk-cli) so other developers can find it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and verification.
