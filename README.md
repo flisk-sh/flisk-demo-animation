@@ -27,3 +27,7 @@ open flisk-demo-animation/index.html
 ⭐ **Like what you see?** [Star flisk](https://github.com/flisk-sh/flisk-cli) so other developers can find it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and verification.
+
+## Privacy
+
+The page loads the Flisk Sans typeface from GitHub (raw.githubusercontent.com, with its stylesheet from flisk.si), so GitHub receives your IP address. Nothing else is loaded from another site.
